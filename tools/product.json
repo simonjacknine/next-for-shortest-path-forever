@@ -1,0 +1,35 @@
+{
+  "id": "shortestpathforever",
+  "displayName": "NEXT! for Shortest Path Forever",
+  "repository": "simonjacknine/next-for-shortest-path-forever",
+  "repositoryId": 1508725379,
+  "curseforgeProjectId": null,
+  "uploadStatus": "blocked",
+  "version": "1.0.0",
+  "channel": "alpha",
+  "versionScheme": "SemVer",
+  "tagPrefix": "v",
+  "artifactPrefix": "NextShortestPathForever",
+  "directory": "NextShortestPathForever",
+  "toc": "NextShortestPathForever.toc",
+  "runtime": ["Adapter.lua", "Plugin.lua"],
+  "generated": ["GazetteProvider.lua"],
+  "licenses": ["LICENSE"],
+  "assets": [],
+  "requiredProductIds": ["core", "connect"],
+  "requiredDependencies": {
+    "core": {"directory": "QuestTargets", "curseforgeProjectId": 1709717, "slug": "next"},
+    "connect": {"directory": "NextConnect", "curseforgeProjectId": null, "slug": null}
+  },
+  "host": "ShortestPathForever",
+  "apiExports": {},
+  "apiRequires": {"connect": {"major": 1, "minMinor": 0}},
+  "requiredCapabilities": ["navigation"],
+  "optionalDependencies": ["addon-gazette"],
+  "flavors": {
+    "Forever": {"build": "1.60.1.71619", "interface": 16001, "gameVersionTypeID": 88568}
+  },
+  "changelog": "CHANGELOG.md",
+  "locales": ["deDE", "enUS", "esES", "esMX", "frFR", "itIT", "jaJP", "koKR", "ptBR", "ruRU", "trTR", "zhCN", "zhTW"],
+  "tests": ["runtime", "compatibility", "localization", "release"]
+}
